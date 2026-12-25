@@ -1,0 +1,542 @@
+[
+  {
+    "name": "IPhone 18 Pro Max",
+    "names": "IPhone 18 \nPro Max",
+    "text": "Apple's largest flagship, with a 6.9-inch display, a triple 48 MP camera system and up to 1TB of storage. Built for heavy daily use, video recording and long battery life.",
+    "category": "Phones",
+    "basePrice": 1250000,
+    "images": [
+      "assets/image/18.webp"
+    ],
+    "stock": 25
+  },
+  {
+    "name": "IPhone 17 Air",
+    "names": "IPhone 17 \nAir",
+    "text": "A thin, light iPhone that is easy to carry all day. It has a 6.6-inch display, a 48 MP main camera and up to 512GB of storage.",
+    "category": "Phones",
+    "basePrice": 950000,
+    "images": [
+      "assets/image/17air.jpeg"
+    ],
+    "stock": 25,
+    "discount": {
+      "type": "percent",
+      "value": 20,
+      "label": "Deal"
+    }
+  },
+  {
+    "name": "iPhone 16 Pro Max",
+    "names": "",
+    "text": "256GB, Titanium, A18 Pro, 5G",
+    "category": "Phones",
+    "basePrice": 1470000,
+    "images": [
+      "https://i.pinimg.com/736x/1f/e1/15/1fe11571d7b862c0eb71b2de0c396788.jpg"
+    ],
+    "stock": 12
+  },
+  {
+    "name": "iPhone 16 Pro",
+    "names": "",
+    "text": "128GB, Camera Control, USB-C",
+    "category": "Phones",
+    "basePrice": 1290000,
+    "images": [
+      "https://i.pinimg.com/736x/04/8a/f2/048af2e32f27d33bac0c63133926712e.jpg"
+    ],
+    "stock": 15,
+    "discount": {
+      "type": "percent",
+      "value": 20,
+      "label": "Deal"
+    }
+  },
+  {
+    "name": "iPhone 16",
+    "names": "",
+    "text": "128GB, A18, Action Button",
+    "category": "Phones",
+    "basePrice": 930000,
+    "images": [
+      "https://i.pinimg.com/1200x/f6/6b/7c/f66b7c52e0c7ae784b4cb3480de0493c.jpg"
+    ],
+    "stock": 25
+  },
+  {
+    "name": "iPhone 15 Pro Max",
+    "names": "",
+    "text": "256GB, Titanium, A17 Pro",
+    "category": "Phones",
+    "basePrice": 1110000,
+    "images": [
+      "https://i.pinimg.com/736x/2a/38/af/2a38af4935a93d694bfcaf2f94e44c17.jpg"
+    ],
+    "stock": 8,
+    "discount": {
+      "type": "percent",
+      "value": 20,
+      "label": "Deal"
+    }
+  },
+  {
+    "name": "iPhone 15",
+    "names": "",
+    "text": "128GB, USB-C, Dynamic Island",
+    "category": "Phones",
+    "basePrice": 690000,
+    "images": [
+      "https://i.pinimg.com/1200x/35/4d/a4/354da47d7e772ac0382538a42a2130b0.jpg"
+    ],
+    "stock": 20
+  },
+  {
+    "name": "Samsung Galaxy S25 Ultra",
+    "names": "",
+    "text": "12GB/512GB, S Pen, Galaxy AI",
+    "category": "Android",
+    "basePrice": 1410000,
+    "images": [
+      "https://i.pinimg.com/736x/2b/e5/b6/2be5b64a3908ffd946ad1b50687c49b8.jpg"
+    ],
+    "stock": 10,
+    "discount": {
+      "type": "percent",
+      "value": 20,
+      "label": "Deal"
+    }
+  },
+  {
+    "name": "Samsung Galaxy S24 Ultra",
+    "names": "",
+    "text": "12GB/256GB, S Pen, Titanium",
+    "category": "Android",
+    "basePrice": 1050000,
+    "images": [
+      "https://i.pinimg.com/736x/0a/9d/67/0a9d67afe0797699d21897b46734cafd.jpg"
+    ],
+    "stock": 14,
+    "discount": {
+      "type": "percent",
+      "value": 20,
+      "label": "Deal"
+    }
+  },
+  {
+    "name": "Samsung Galaxy Z Fold 6",
+    "names": "",
+    "text": "Foldable, 12GB/512GB",
+    "category": "Android",
+    "basePrice": 1710000,
+    "images": [
+      "https://i.pinimg.com/1200x/ac/f4/bd/acf4bd76293f29be9301c74cf5da76a3.jpg"
+    ],
+    "stock": 5
+  },
+  {
+    "name": "Samsung Galaxy A55",
+    "names": "",
+    "text": "8GB/256GB, AMOLED 120Hz",
+    "category": "Android",
+    "basePrice": 408000,
+    "images": [
+      "https://i.pinimg.com/736x/73/ea/9a/73ea9ae8269717249249220677fb5894.jpg"
+    ],
+    "stock": 30,
+    "discount": {
+      "type": "percent",
+      "value": 20,
+      "label": "Deal"
+    }
+  },
+  {
+    "name": "Google Pixel 9 Pro",
+    "names": "",
+    "text": "Tensor G4, 256GB, Gemini AI",
+    "category": "Android",
+    "basePrice": 990000,
+    "images": [
+      "https://i.pinimg.com/736x/a9/20/5f/a9205f4953c76350e268e400cfe2a382.jpg"
+    ],
+    "stock": 7
+  },
+  {
+    "name": "Xiaomi Redmi Note 13 Pro",
+    "names": "",
+    "text": "200MP camera, 8GB/256GB",
+    "category": "Android",
+    "basePrice": 252000,
+    "images": [
+      "https://i.pinimg.com/736x/af/51/9a/af519a5f003b8333c628e3f4cc336cae.jpg"
+    ],
+    "stock": 45,
+    "discount": {
+      "type": "percent",
+      "value": 20,
+      "label": "Deal"
+    }
+  },
+  {
+    "name": "Tecno Camon 30 Premier",
+    "names": "",
+    "text": "Sony LYT-700, 50MP selfie",
+    "category": "Android",
+    "basePrice": 348000,
+    "images": [
+      "https://i.pinimg.com/1200x/4d/da/b2/4ddab23aff5657fba8715afc5eaec83f.jpg"
+    ],
+    "stock": 22
+  },
+  {
+    "name": "Infinix GT 20 Pro",
+    "names": "",
+    "text": "Gaming, 144Hz, 120W",
+    "category": "Android",
+    "basePrice": 294000,
+    "images": [
+      "https://i.pinimg.com/736x/7c/c7/74/7cc774a3a20509761dbbb0fc3cb1da12.jpg"
+    ],
+    "stock": 18,
+    "discount": {
+      "type": "percent",
+      "value": 20,
+      "label": "Deal"
+    }
+  },
+  {
+    "name": "AirPods Pro 2 (USB-C)",
+    "names": "",
+    "text": "ANC, Adaptive Audio, H2",
+    "category": "Audio",
+    "basePrice": 204000,
+    "images": [
+      "https://i.pinimg.com/1200x/1c/af/18/1caf188cf779e80e12b4af87543adf3e.jpg"
+    ],
+    "stock": 40,
+    "discount": {
+      "type": "percent",
+      "value": 20,
+      "label": "Deal"
+    }
+  },
+  {
+    "name": "Sony WH-1000XM5",
+    "names": "",
+    "text": "Class-leading ANC, 30H",
+    "category": "Audio",
+    "basePrice": 372000,
+    "images": [
+      "https://i.pinimg.com/736x/a7/72/b5/a772b50e9b8a3abfc95c9ce9308d0bf1.jpg"
+    ],
+    "stock": 18,
+    "discount": {
+      "type": "percent",
+      "value": 20,
+      "label": "Deal"
+    }
+  },
+  {
+    "name": "JBL Flip 6",
+    "names": "",
+    "text": "Waterproof, 12H, PartyBoost",
+    "category": "Audio",
+    "basePrice": 111000,
+    "images": [
+      "https://i.pinimg.com/736x/6f/af/73/6faf73fae0424bc6c61dc61ca554983d.jpg"
+    ],
+    "stock": 50
+  },
+  {
+    "name": "Galaxy Buds 3 Pro",
+    "names": "",
+    "text": "ANC, 24-bit Hi-Fi",
+    "category": "Audio",
+    "basePrice": 186000,
+    "images": [
+      "https://i.pinimg.com/736x/b4/87/e2/b487e2d954def231a4029eafcb21d31b.jpg"
+    ],
+    "stock": 22,
+    "discount": {
+      "type": "percent",
+      "value": 20,
+      "label": "Deal"
+    }
+  },
+  {
+    "name": "JBL Charge 5",
+    "names": "",
+    "text": "20H, IP67, powerbank",
+    "category": "Audio",
+    "basePrice": 147000,
+    "images": [
+      "https://i.pinimg.com/736x/26/fd/92/26fd92e2b024b26b14c1c9a06af9cb03.jpg"
+    ],
+    "stock": 35
+  },
+  {
+    "name": "Apple Watch Ultra 2",
+    "names": "",
+    "text": "49mm Titanium, Dual GPS",
+    "category": "Wearables",
+    "basePrice": 810000,
+    "images": [
+      "https://i.pinimg.com/736x/d6/5a/8d/d65a8d638e345e2ca081564143cb50d1.jpg"
+    ],
+    "stock": 6
+  },
+  {
+    "name": "Apple Watch Series 10",
+    "names": "",
+    "text": "46mm, S10 chip",
+    "category": "Wearables",
+    "basePrice": 468000,
+    "images": [
+      "https://i.pinimg.com/1200x/c2/36/b8/c236b848a2dac6250b01614a4bd4db2e.jpg"
+    ],
+    "stock": 15,
+    "discount": {
+      "type": "percent",
+      "value": 20,
+      "label": "Deal"
+    }
+  },
+  {
+    "name": "Galaxy Watch 7",
+    "names": "",
+    "text": "BioActive, Wear OS",
+    "category": "Wearables",
+    "basePrice": 270000,
+    "images": [
+      "https://i.pinimg.com/1200x/56/2d/25/562d2519953c34e59ae0389edffb3bb2.jpg"
+    ],
+    "stock": 25
+  },
+  {
+    "name": "Xiaomi Smart Band 9",
+    "names": "",
+    "text": "AMOLED, 21 days battery",
+    "category": "Wearables",
+    "basePrice": 39000,
+    "images": [
+      "https://i.pinimg.com/736x/2d/61/17/2d6117f830444e591451f409fce8725a.jpg"
+    ],
+    "stock": 60,
+    "discount": {
+      "type": "percent",
+      "value": 20,
+      "label": "Deal"
+    }
+  },
+  {
+    "name": "Anker 65W GaN Charger",
+    "names": "",
+    "text": "3 ports, fast charge",
+    "category": "Accessories",
+    "basePrice": 33000,
+    "images": [
+      "https://i.pinimg.com/1200x/80/52/a4/8052a400898364dbe0a0ea8acf58aea1.jpg"
+    ],
+    "stock": 50
+  },
+  {
+    "name": "Apple MagSafe Charger",
+    "names": "",
+    "text": "15W wireless, 1m USB-C",
+    "category": "Accessories",
+    "basePrice": 45000,
+    "images": [
+      "https://i.pinimg.com/1200x/ac/59/ea/ac59ea4fd129bed93c10c76b3c2e60dd.jpg"
+    ],
+    "stock": 45,
+    "discount": {
+      "type": "percent",
+      "value": 20,
+      "label": "Deal"
+    }
+  },
+  {
+    "name": "Baseus 20000mAh PowerBank",
+    "names": "",
+    "text": "22.5W PD, dual USB-C",
+    "category": "Accessories",
+    "basePrice": 43200,
+    "images": [
+      "https://i.pinimg.com/736x/ba/d9/1a/bad91a61066cd9f1675145f4ed220365.jpg"
+    ],
+    "stock": 55
+  },
+  {
+    "name": "Spigen Nano Pop iPhone Case",
+    "names": "",
+    "text": "MagSafe, military drop",
+    "category": "Accessories",
+    "basePrice": 16800,
+    "images": [
+      "https://i.pinimg.com/736x/ec/a7/f7/eca7f754228a50d26845f738cc542a35.jpg"
+    ],
+    "stock": 75,
+    "discount": {
+      "type": "percent",
+      "value": 20,
+      "label": "Deal"
+    }
+  },
+  {
+    "name": "Anker USB-C to USB-C 100W",
+    "names": "",
+    "text": "Braided, 1.8m, PD",
+    "category": "Accessories",
+    "basePrice": 13200,
+    "images": [
+      "https://i.pinimg.com/736x/a1/2d/0a/a12d0a2d5814a49ecc90b0866859e71a.jpg"
+    ],
+    "stock": 120
+  },
+  {
+    "name": "Belkin BoostCharge Pro 3-in-1",
+    "names": "",
+    "text": "iPhone+Watch+AirPods",
+    "category": "Accessories",
+    "basePrice": 129000,
+    "images": [
+      "https://i.pinimg.com/1200x/f9/4d/2c/f94d2cf64eda9f5a835a65304624af66.jpg"
+    ],
+    "stock": 10,
+    "discount": {
+      "type": "percent",
+      "value": 20,
+      "label": "Deal"
+    }
+  },
+  {
+    "name": "Mac M4",
+    "names": "",
+    "text": "Apple's M4 laptop with a fast, efficient chip, a sharp Retina display and all-day battery. Suited to design, development and everyday work.",
+    "category": "Mac",
+    "basePrice": 2400000,
+    "images": [
+      "assets/image/m4.jpeg"
+    ],
+    "stock": 25
+  },
+  {
+    "name": "MacBook Air M3",
+    "names": "",
+    "text": "A thin, fanless MacBook with the M3 chip, a bright 13.6-inch display and up to 18 hours of battery life. Quiet and light enough to carry everywhere.",
+    "category": "Mac",
+    "basePrice": 1650000,
+    "images": [
+      "assets/image/macbook_air.png"
+    ],
+    "stock": 25,
+    "discount": {
+      "type": "percent",
+      "value": 20,
+      "label": "Deal"
+    }
+  },
+  {
+    "name": "HP Core I7",
+    "names": "",
+    "text": "An Intel Core i7 HP laptop with plenty of power for multitasking, office work and school. It is a solid choice for students and professionals.",
+    "category": "Windows",
+    "basePrice": 450000,
+    "images": [
+      "assets/image/i7.avif"
+    ],
+    "stock": 25
+  },
+  {
+    "name": "Dell XPS 13",
+    "names": "",
+    "text": "A compact Windows laptop with a narrow-bezel 13-inch display and an Intel Core Ultra processor. Good for work on the go.",
+    "category": "Windows",
+    "basePrice": 1200000,
+    "images": [
+      "assets/image/dell_xps.png"
+    ],
+    "stock": 25,
+    "discount": {
+      "type": "percent",
+      "value": 20,
+      "label": "Deal"
+    }
+  },
+  {
+    "name": "Lenovo ThinkPad X1",
+    "names": "",
+    "text": "A business laptop with a sturdy build, a comfortable keyboard and strong security features. Designed for long working days.",
+    "category": "Windows",
+    "basePrice": 1100000,
+    "images": [
+      "assets/image/thinkpad.png"
+    ],
+    "stock": 25
+  },
+  {
+    "name": "Router",
+    "names": "",
+    "text": "A basic Wi-Fi router for home or small office use. It connects several devices to the internet at the same time.",
+    "category": "Router",
+    "basePrice": 35000,
+    "images": [
+      "assets/image/router.jpeg"
+    ],
+    "stock": 25
+  },
+  {
+    "name": "TP-Link Archer AX55",
+    "names": "",
+    "text": "A Wi-Fi 6 router with fast speeds and support for many devices at once. It is a good upgrade for busy homes.",
+    "category": "Router",
+    "basePrice": 95000,
+    "images": [
+      "assets/image/archer.png"
+    ],
+    "stock": 25,
+    "discount": {
+      "type": "percent",
+      "value": 20,
+      "label": "Deal"
+    }
+  },
+  {
+    "name": "Google Nest Wifi",
+    "names": "",
+    "text": "A mesh Wi-Fi system that covers large homes with a single network. It is simple to set up with the Google Home app.",
+    "category": "Router",
+    "basePrice": 180000,
+    "images": [
+      "assets/image/google.webp"
+    ],
+    "stock": 25
+  },
+  {
+    "name": "TP-Link Deco X55",
+    "names": "",
+    "text": "A mesh Wi-Fi kit that removes dead spots in bigger houses. Each unit works together to keep one strong network throughout.",
+    "category": "Router",
+    "basePrice": 210000,
+    "images": [
+      "assets/image/deco.png"
+    ],
+    "stock": 25,
+    "discount": {
+      "type": "percent",
+      "value": 20,
+      "label": "Deal"
+    }
+  },
+  {
+    "name": "MikroTik hAP ax3",
+    "names": "",
+    "text": "A business-grade router with Wi-Fi 6 and multiple Ethernet ports. Good for small offices that need more control over their network.",
+    "category": "Router",
+    "basePrice": 165000,
+    "images": [
+      "assets/image/mikrotik.png"
+    ],
+    "stock": 25
+  }
+]

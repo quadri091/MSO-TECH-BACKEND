@@ -1,0 +1,40 @@
+{
+  "name": "mso-tech-backend",
+  "version": "1.0.0",
+  "description": "MSO TECH shop backend: customers, products with discounts, saved delivery locations, Paystack checkout, orders and driver delivery",
+  "main": "index.js",
+  "license": "ISC",
+  "engines": {
+    "node": ">=20"
+  },
+  "scripts": {
+    "start": "node index.js",
+    "dev": "nodemon index.js",
+    "create-superadmin": "node scripts/create-superadmin.js",
+    "seed-products": "node scripts/seed-products.js",
+    "migrate-products": "node scripts/migrate-products.js",
+    "test": "node tests/smoke.js",
+    "test:integration": "node tests/integration.js",
+    "migrate-to-bus-delivery": "node scripts/migrate-to-bus-delivery.js"
+  },
+  "dependencies": {
+    "axios": "^1.22.0",
+    "bcryptjs": "^3.0.3",
+    "cloudinary": "^2.11.0",
+    "cors": "^2.8.6",
+    "dotenv": "^18.0.10",
+    "express": "^5.3.0",
+    "express-rate-limit": "^8.7.6",
+    "google-auth-library": "^11.4.0",
+    "helmet": "^9.0.0",
+    "jose": "^5.10.0",
+    "jsonwebtoken": "^9.0.3",
+    "mongoose": "^9.13.4",
+    "nodemailer": "^10.6.7",
+    "socket.io": "^4.8.4"
+  },
+  "devDependencies": {
+    "nodemon": "^3.1.14",
+    "socket.io-client": "^4.8.4"
+  }
+}
